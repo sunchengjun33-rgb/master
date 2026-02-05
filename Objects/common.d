@@ -1,0 +1,17 @@
+.\objects\common.o: ..\..\..\..\components\driver\common.c
+.\objects\common.o: ..\..\..\..\components\inc\types.h
+.\objects\common.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\common.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\common.o: ..\..\..\..\components\driver\rcc.h
+.\objects\common.o: ..\..\..\..\components\cmsis\include\cst92f30.h
+.\objects\common.o: ..\..\..\..\components\cmsis\include\core_cm0.h
+.\objects\common.o: ..\..\..\..\components\cmsis\include\core_cmInstr.h
+.\objects\common.o: ..\..\..\..\components\cmsis\include\core_cmFunc.h
+.\objects\common.o: ..\..\..\..\components\cmsis\device\system_cst92f30.h
+.\objects\common.o: ..\..\..\..\components\driver\pwrmgr.h
+.\objects\common.o: ..\..\..\..\components\inc\hal_mcu.h
+.\objects\common.o: ..\..\..\..\components\inc\hal_defs.h
+.\objects\common.o: ..\..\..\..\components\driver\common.h
+.\objects\common.o: ..\..\..\..\components\driver\gpio.h
+.\objects\common.o: ..\src\cst92f30_it.h
+.\objects\common.o: ..\..\..\..\libraries\cst92f30_btlib.h

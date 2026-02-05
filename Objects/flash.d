@@ -1,0 +1,16 @@
+.\objects\flash.o: ..\..\..\..\components\driver\flash.c
+.\objects\flash.o: ..\..\..\..\components\cmsis\include\cst92f30.h
+.\objects\flash.o: ..\..\..\..\components\inc\types.h
+.\objects\flash.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\flash.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\flash.o: ..\..\..\..\components\cmsis\include\core_cm0.h
+.\objects\flash.o: ..\..\..\..\components\cmsis\include\core_cmInstr.h
+.\objects\flash.o: ..\..\..\..\components\cmsis\include\core_cmFunc.h
+.\objects\flash.o: ..\..\..\..\components\cmsis\device\system_cst92f30.h
+.\objects\flash.o: ..\..\..\..\components\osal\include\osal.h
+.\objects\flash.o: ..\..\..\..\components\osal\include\comdef.h
+.\objects\flash.o: ..\..\..\..\components\inc\hal_defs.h
+.\objects\flash.o: ..\..\..\..\components\osal\include\OSAL_Memory.h
+.\objects\flash.o: ..\..\..\..\components\osal\include\OSAL_Timers.h
+.\objects\flash.o: ..\..\..\..\components\driver\flash.h
+.\objects\flash.o: ..\..\..\..\components\inc\hal_mcu.h

@@ -1,0 +1,15 @@
+.\objects\rcc.o: ..\..\..\..\components\driver\rcc.c
+.\objects\rcc.o: ..\..\..\..\components\inc\types.h
+.\objects\rcc.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\rcc.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\rcc.o: ..\..\..\..\components\cmsis\include\cst92f30.h
+.\objects\rcc.o: ..\..\..\..\components\cmsis\include\core_cm0.h
+.\objects\rcc.o: ..\..\..\..\components\cmsis\include\core_cmInstr.h
+.\objects\rcc.o: ..\..\..\..\components\cmsis\include\core_cmFunc.h
+.\objects\rcc.o: ..\..\..\..\components\cmsis\device\system_cst92f30.h
+.\objects\rcc.o: ..\src\cst92f30_it.h
+.\objects\rcc.o: ..\..\..\..\components\driver\rcc.h
+.\objects\rcc.o: ..\..\..\..\components\driver\gpio.h
+.\objects\rcc.o: ..\..\..\..\components\inc\global_config.h
+.\objects\rcc.o: ..\..\..\..\libraries\cst92f30_btlib.h
+.\objects\rcc.o: ..\..\..\..\components\driver\common.h

@@ -1,0 +1,623 @@
+Dependencies for Project 'simple_peripheral', Target 'cst92f30': (DO NOT MODIFY !)
+F (..\..\..\..\components\cmsis\device\keil\startup_cst92f30.s)(0x624E352A)(--cpu Cortex-M0 --pd "__EVAL SETA 1" -g --apcs=interwork --pd "__MICROLIB SETA 1"-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30--pd "__UVISION_VERSION SETA 514"--list .\listings\startup_cst92f30.lst --xref -o .\objects\startup_cst92f30.o --depend .\objects\startup_cst92f30.d)
+F (..\..\..\..\components\cmsis\device\system_cst92f30.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\system_cst92f30.o --omf_browse .\objects\system_cst92f30.crf --depend .\objects\system_cst92f30.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+F (..\..\..\..\components\driver\pwrmgr.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\pwrmgr.o --omf_browse .\objects\pwrmgr.crf --depend .\objects\pwrmgr.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\app_config.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_sleep.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x624E352B)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\inc\timer.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_common.h)(0x62860098)
+F (..\..\..\..\components\driver\common.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\common.o --omf_browse .\objects\common.crf --depend .\objects\common.d)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\src\cst92f30_it.h)(0x624E352E)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+F (..\..\..\..\components\driver\gpio.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\app_config.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+F (..\..\..\..\components\driver\uart.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\app_config.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+F (..\..\..\..\components\driver\flash.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\flash.o --omf_browse .\objects\flash.crf --depend .\objects\flash.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\flash.h)(0x624E352A)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+F (..\..\..\..\components\driver\rcc.c)(0x624E352A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\rcc.o --omf_browse .\objects\rcc.crf --depend .\objects\rcc.d)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\src\cst92f30_it.h)(0x624E352E)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\components\inc\global_config.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+F (..\..\..\..\components\driver\adc.c)(0x697C7C72)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\app_config.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\adc.h)(0x624E352A)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+F (..\..\..\..\components\osal\snv\osal_snv.c)(0x6285FFBA)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\osal_snv.o --omf_browse .\objects\osal_snv.crf --depend .\objects\osal_snv.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\flash.h)(0x624E352A)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\osal_snv.h)(0x624E352B)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+F (..\..\..\..\components\profiles\DevInfo\devinfoservice.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\devinfoservice.o --omf_browse .\objects\devinfoservice.crf --depend .\objects\devinfoservice.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\gatt_profile_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\components\profiles\DevInfo\devinfoservice.h)(0x624E352B)
+F (..\..\..\..\components\profiles\GATT\gattservapp.c)(0x62947820)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\gattservapp.o --omf_browse .\objects\gattservapp.crf --depend .\objects\gattservapp.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\ble\host\l2cap_util.h)(0x62443891)
+I (..\..\..\..\components\ble\host\gatt_server.h)(0x6285F4E2)
+F (..\..\..\..\components\profiles\Roles\gap.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\gap.o --omf_browse .\objects\gap.crf --depend .\objects\gap.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+F (..\..\..\..\components\profiles\Roles\gapbondmgr.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\gapbondmgr.o --omf_browse .\objects\gapbondmgr.crf --depend .\objects\gapbondmgr.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\osal_snv.h)(0x624E352B)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\hci.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\components\ble\host\gapgattserver.h)(0x6286008C)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+F (..\..\..\..\components\profiles\Roles\gapgattserver.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\gapgattserver.o --omf_browse .\objects\gapgattserver.crf --depend .\objects\gapgattserver.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\..\..\..\components\ble\host\gapgattserver.h)(0x6286008C)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+F (..\..\..\..\components\profiles\Roles\peripheral.c)(0x67683C4A)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\peripheral.o --omf_browse .\objects\peripheral.crf --depend .\objects\peripheral.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\hci\hci_tl.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\hci.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\components\ble\hci\hci_data.h)(0x624E352A)
+I (..\..\..\..\components\ble\hci\hci_event.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\osal\include\osal_snv.h)(0x624E352B)
+I (..\..\..\..\components\ble\host\gatt_server.h)(0x6285F4E2)
+I (..\..\..\..\components\profiles\Roles\peripheral.h)(0x6285FF22)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+I (..\..\..\..\components\inc\global_config.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\driver\flash.h)(0x624E352A)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+F (..\..\..\..\components\profiles\SimpleProfile\simpleGATTprofile.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\simplegattprofile.o --omf_browse .\objects\simplegattprofile.crf --depend .\objects\simplegattprofile.d)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\..\..\..\components\profiles\SimpleProfile\simpleGATTprofile.h)(0x624E352B)
+F (..\..\..\..\libraries\keil\cst92f30_btlib.lib)(0x6294788E)()
+F (..\src\main.c)(0x697C7947)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\global_config.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_debug.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_hw_drv.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\driver\flash.h)(0x624E352A)
+I (..\src\cst92f30_it.h)(0x624E352E)
+I (..\src\board.h)(0x624E352E)
+F (..\src\cst92f30_it.c)(0x624E352E)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\cst92f30_it.o --omf_browse .\objects\cst92f30_it.crf --depend .\objects\cst92f30_it.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_common.h)(0x62860098)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\src\cst92f30_it.h)(0x624E352E)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+F (..\src\OSAL_SimpleBLEPeripheral.c)(0x6285FED2)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\osal_simplebleperipheral.o --omf_browse .\objects\osal_simplebleperipheral.crf --depend .\objects\osal_simplebleperipheral.d)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Tasks.h)(0x624E352B)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\ble\hci\hci_tl.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\hci.h)(0x624E352A)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\components\ble\hci\hci_data.h)(0x624E352A)
+I (..\..\..\..\components\ble\hci\hci_event.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\..\..\..\components\ble\host\gapgattserver.h)(0x6286008C)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\components\profiles\Roles\peripheral.h)(0x6285FF22)
+I (..\src\simpleBLEPeripheral.h)(0x624E352E)
+F (..\src\simpleBLEPeripheral.c)(0x697C5D23)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\simplebleperipheral.o --omf_browse .\objects\simplebleperipheral.crf --depend .\objects\simplebleperipheral.d)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x624E352B)
+I (..\..\..\..\components\ble\include\gatt.h)(0x62860048)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\att.h)(0x62947876)
+I (..\..\..\..\components\ble\include\l2cap.h)(0x6285FFFF)
+I (..\..\..\..\components\ble\include\gatt_uuid.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\hci.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\host\gapgattserver.h)(0x6286008C)
+I (..\..\..\..\components\ble\host\gattservapp.h)(0x624E3529)
+I (..\..\..\..\components\profiles\DevInfo\devinfoservice.h)(0x624E352B)
+I (..\..\..\..\components\profiles\SimpleProfile\simpleGATTprofile.h)(0x624E352B)
+I (..\..\..\..\components\ble\host\linkdb.h)(0x624E352A)
+I (..\..\..\..\components\profiles\Roles\peripheral.h)(0x6285FF22)
+I (..\..\..\..\components\profiles\Roles\gapbondmgr.h)(0x6285FF4D)
+I (..\..\..\..\components\ble\include\gap.h)(0x624E352A)
+I (..\..\..\..\components\ble\include\sm.h)(0x6285FFE2)
+I (..\src\simpleBLEPeripheral.h)(0x624E352E)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\inc\global_config.h)(0x624E352A)
+I (..\..\..\..\components\driver\adc.h)(0x624E352A)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5475F300)
+F (..\src\SimpleBLEPeripheral_Main.c)(0x624E352E)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\simplebleperipheral_main.o --omf_browse .\objects\simplebleperipheral_main.crf --depend .\objects\simplebleperipheral_main.d)
+I (..\..\..\..\components\osal\include\OSAL.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Tasks.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_PwrMgr.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\osal_snv.h)(0x624E352B)
+F (..\src\board.c)(0x628730A8)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\board.o --omf_browse .\objects\board.crf --depend .\objects\board.d)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\inc\global_config.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll.h)(0x624E3529)
+I (..\..\..\..\components\ble\include\bcomdef.h)(0x624E352A)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\inc\rom_variable.h)(0x624E352A)
+I (..\..\..\..\libraries\cst92f30_btlib.h)(0x629776F7)
+I (..\..\..\..\components\driver\rcc.h)(0x624E352A)
+I (..\..\..\..\components\driver\common.h)(0x624E352A)
+I (..\..\..\..\components\driver\pwrmgr.h)(0x624E352B)
+I (..\..\..\..\components\inc\hal_mcu.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_debug.h)(0x624E352A)
+I (..\..\..\..\components\ble\controller\ll_hw_drv.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_def.h)(0x624E3529)
+I (..\..\..\..\components\ble\controller\ll_buf.h)(0x624E3529)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\log.h)(0x624E352C)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\src\usr_config.h)(0x697C8F15)
+I (..\..\..\..\components\driver\flash.h)(0x624E352A)
+I (..\src\cst92f30_it.h)(0x624E352E)
+F (..\..\..\..\external\cs_printf\cs_printf.c)(0x624E352B)(--c99 -c --cpu Cortex-M0 -D__EVAL -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I..\..\..\..\components\ble\controller -I..\..\..\..\components\ble\hci -I..\..\..\..\components\ble\host -I..\..\..\..\components\ble\include -I..\..\..\..\components\cmsis\device -I..\..\..\..\components\cmsis\include -I..\..\..\..\components\driver -I..\..\..\..\components\inc -I..\..\..\..\components\osal\include -I..\..\..\..\components\profiles\ancs -I..\..\..\..\components\profiles\DevInfo -I..\..\..\..\components\profiles\GATT -I..\..\..\..\components\profiles\hrs -I..\..\..\..\components\profiles\Keys -I..\..\..\..\components\profiles\ota -I..\..\..\..\components\profiles\ota_app -I..\..\..\..\components\profiles\Roles -I..\..\..\..\components\profiles\SimpleProfile -I..\..\..\..\libraries -I..\src -I..\..\..\..\external\cs_printf-I D:\Keil_v5\ARM\RV31\INC-I D:\Keil_v5\ARM\CMSIS\Include-I D:\Keil_v5\ARM\Inc\Chipsea\CST92F30-D__UVISION_VERSION="514"-o .\objects\cs_printf.o --omf_browse .\objects\cs_printf.crf --depend .\objects\cs_printf.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5475F2FA)
+I (..\..\..\..\components\osal\include\osal.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\comdef.h)(0x624E352B)
+I (..\..\..\..\components\inc\types.h)(0x624E352B)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5475F300)
+I (D:\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5475F300)
+I (..\..\..\..\components\inc\hal_defs.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Memory.h)(0x624E352B)
+I (..\..\..\..\components\osal\include\OSAL_Timers.h)(0x624E352B)
+I (..\..\..\..\components\driver\uart.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cm0.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmInstr.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\include\core_cmFunc.h)(0x624E352A)
+I (..\..\..\..\components\cmsis\device\system_cst92f30.h)(0x624E352A)
+I (..\..\..\..\components\driver\gpio.h)(0x624E352A)
+I (..\..\..\..\external\cs_printf\cs_printf.h)(0x624E352B)
+I (..\src\usr_config.h)(0x697C8F15)

@@ -1,0 +1,112 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.18.0.0
+Copyright (C) 2016 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 67 Administrator, 5, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.18
+Toolchain Path:  C:\Users\Administrator\AppData\Local\Keil_v518\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 1 (build 61)
+Assembler:       Armasm.exe V5.06 update 1 (build 61)
+Linker/Locator:  ArmLink.exe V5.06 update 1 (build 61)
+Library Manager: ArmAr.exe V5.06 update 1 (build 61)
+Hex Converter:   FromElf.exe V5.06 update 1 (build 61)
+CPU DLL:         SARMCM3.DLL V5.18
+Dialog DLL:      DARMCM1.DLL V1.12.0.0
+Target DLL:      Segger\JL2CM3.dll V2.99.18.0
+Dialog DLL:      TARMCM1.DLL V1.9.0.0
+ 
+<h2>Project:</h2>
+C:\Users\Administrator\Desktop\CST92F30_SDK_V1.4\Software\BLE\projects\ble_peripheral\prj_uart_ble2\prj_uart_ble\keil\uart_ble.uvproj
+Project File Date:  01/02/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 1 (build 61)', folder: 'C:\Users\Administrator\AppData\Local\Keil_v518\ARM\ARMCC\Bin'
+Rebuild target 'cst92f30'
+compiling OSAL_SimpleBLEPeripheral.c...
+..\src\OSAL_SimpleBLEPeripheral.c(15): error:  #5: cannot open source input file "types.h": No such file or directory
+  #include "types.h"
+..\src\OSAL_SimpleBLEPeripheral.c: 0 warnings, 1 error
+compiling SimpleBLEPeripheral_Main.c...
+..\src\SimpleBLEPeripheral_Main.c(17): error:  #5: cannot open source input file "OSAL.h": No such file or directory
+  #include "OSAL.h"
+..\src\SimpleBLEPeripheral_Main.c: 0 warnings, 1 error
+compiling gapgattserver.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\Roles\gapgattserver.c": No such file or directory
+..\..\..\..\components\profiles\Roles\gapgattserver.c: 0 warnings, 1 error
+compiling cst92f30_it.c...
+C:\Users\Administrator\AppData\Local\Keil_v518\ARM\Inc\Chipsea\CST92F30\cst92f30.h(20): error:  #5: cannot open source input file "types.h": No such file or directory
+  #include "types.h"
+..\src\cst92f30_it.c: 0 warnings, 1 error
+compiling devinfoservice.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\DevInfo\devinfoservice.c": No such file or directory
+..\..\..\..\components\profiles\DevInfo\devinfoservice.c: 0 warnings, 1 error
+compiling uart.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\uart.c": No such file or directory
+..\..\..\..\components\driver\uart.c: 0 warnings, 1 error
+compiling cs_printf.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\external\cs_printf\cs_printf.c": No such file or directory
+..\..\..\..\external\cs_printf\cs_printf.c: 0 warnings, 1 error
+compiling gpio.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\gpio.c": No such file or directory
+..\..\..\..\components\driver\gpio.c: 0 warnings, 1 error
+assembling startup_cst92f30.s...
+startup_cst92f30.s: error: A1023E: File "..\..\..\..\components\cmsis\device\keil\startup_cst92f30.s" could not be opened: No such file or directory
+compiling common.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\common.c": No such file or directory
+..\..\..\..\components\driver\common.c: 0 warnings, 1 error
+compiling pwrmgr.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\pwrmgr.c": No such file or directory
+..\..\..\..\components\driver\pwrmgr.c: 0 warnings, 1 error
+compiling gapbondmgr.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\Roles\gapbondmgr.c": No such file or directory
+..\..\..\..\components\profiles\Roles\gapbondmgr.c: 0 warnings, 1 error
+compiling simpleGATTprofile.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\SimpleProfile\simpleGATTprofile.c": No such file or directory
+..\..\..\..\components\profiles\SimpleProfile\simpleGATTprofile.c: 0 warnings, 1 error
+compiling board.c...
+C:\Users\Administrator\AppData\Local\Keil_v518\ARM\Inc\Chipsea\CST92F30\cst92f30.h(20): error:  #5: cannot open source input file "types.h": No such file or directory
+  #include "types.h"
+..\src\board.c: 0 warnings, 1 error
+compiling gap.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\Roles\gap.c": No such file or directory
+..\..\..\..\components\profiles\Roles\gap.c: 0 warnings, 1 error
+compiling system_cst92f30.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\cmsis\device\system_cst92f30.c": No such file or directory
+..\..\..\..\components\cmsis\device\system_cst92f30.c: 0 warnings, 1 error
+compiling peripheral.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\Roles\peripheral.c": No such file or directory
+..\..\..\..\components\profiles\Roles\peripheral.c: 0 warnings, 1 error
+compiling osal_snv.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\osal\snv\osal_snv.c": No such file or directory
+..\..\..\..\components\osal\snv\osal_snv.c: 0 warnings, 1 error
+compiling flash.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\flash.c": No such file or directory
+..\..\..\..\components\driver\flash.c: 0 warnings, 1 error
+compiling gattservapp.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\GATT\gattservapp.c": No such file or directory
+..\..\..\..\components\profiles\GATT\gattservapp.c: 0 warnings, 1 error
+compiling rcc.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\driver\rcc.c": No such file or directory
+..\..\..\..\components\driver\rcc.c: 0 warnings, 1 error
+compiling simpleBLEPeripheral.c...
+..\src\simpleBLEPeripheral.c(15): error:  #5: cannot open source input file "OSAL.h": No such file or directory
+  #include "OSAL.h"
+..\src\simpleBLEPeripheral.c: 0 warnings, 1 error
+compiling main.c...
+C:\Users\Administrator\AppData\Local\Keil_v518\ARM\Inc\Chipsea\CST92F30\cst92f30.h(20): error:  #5: cannot open source input file "types.h": No such file or directory
+  #include "types.h"
+..\src\main.c: 0 warnings, 1 error
+compiling bleuart_service.c...
+"no source": Error:  #5: cannot open source input file "..\..\..\..\components\profiles\bleuart\bleuart_service.c": No such file or directory
+..\..\..\..\components\profiles\bleuart\bleuart_service.c: 0 warnings, 1 error
+".\Objects\cst92f30.axf" - 7 Error(s), 0 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

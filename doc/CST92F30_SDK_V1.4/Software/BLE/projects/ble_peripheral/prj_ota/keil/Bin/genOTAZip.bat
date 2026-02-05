@@ -1,0 +1,1 @@
+perl nrfota.pl

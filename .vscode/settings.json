@@ -1,0 +1,10 @@
+{
+    "EIDE.ARM.Option.Keil5Path": "D:\\Keil_v5\\ARM\\ARMCC",
+    "python-envs.pythonProjects": [
+        {
+            "path": "",
+            "envManager": "ms-python.python:system",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

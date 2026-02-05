@@ -1,0 +1,9 @@
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\device\system_cst92f30.c
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\include\cst92f30.h
+.\objects\system_cst92f30.o: ..\..\..\..\components\inc\types.h
+.\objects\system_cst92f30.o: C:\Users\Administrator\AppData\Local\Keil_v518\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\system_cst92f30.o: C:\Users\Administrator\AppData\Local\Keil_v518\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\include\core_cm0.h
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\include\core_cmInstr.h
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\include\core_cmFunc.h
+.\objects\system_cst92f30.o: ..\..\..\..\components\cmsis\device\system_cst92f30.h

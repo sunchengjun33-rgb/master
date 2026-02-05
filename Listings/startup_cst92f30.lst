@@ -1,0 +1,490 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000         ;*******************************************************
+                       ***********************
+    2 00000000         ;
+    3 00000000         ;  Copyright (C), 2018, CHIPSEA Co., Ltd.
+    4 00000000         ;
+    5 00000000         ;*******************************************************
+                       ***********************
+    6 00000000         ; * @file     startup_cst92f30.s
+    7 00000000         ; * @brief    CMSIS Core Device Startup File for
+    8 00000000         ; *           CST92F30 Device Series
+    9 00000000         ; * @version  V1.00
+   10 00000000         ; * @date     2018.08.13
+   11 00000000         ; *
+   12 00000000         ; * @note
+   13 00000000         ; *
+   14 00000000         ; ******************************************************
+                       ************************/
+   15 00000000         ;/* Copyright (c) 2011 - 2012 ARM LIMITED
+   16 00000000         ;
+   17 00000000         ;   All rights reserved.
+   18 00000000         ;   Redistribution and use in source and binary forms, w
+                       ith or without
+   19 00000000         ;   modification, are permitted provided that the follow
+                       ing conditions are met:
+   20 00000000         ;   - Redistributions of source code must retain the abo
+                       ve copyright
+   21 00000000         ;     notice, this list of conditions and the following 
+                       disclaimer.
+   22 00000000         ;   - Redistributions in binary form must reproduce the 
+                       above copyright
+   23 00000000         ;     notice, this list of conditions and the following 
+                       disclaimer in the
+   24 00000000         ;     documentation and/or other materials provided with
+                        the distribution.
+   25 00000000         ;   - Neither the name of ARM nor the names of its contr
+                       ibutors may be used
+   26 00000000         ;     to endorse or promote products derived from this s
+                       oftware without
+   27 00000000         ;     specific prior written permission.
+   28 00000000         ;   *
+   29 00000000         ;   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS A
+                       ND CONTRIBUTORS "AS IS"
+   30 00000000         ;   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BU
+                       T NOT LIMITED TO, THE
+   31 00000000         ;   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FO
+                       R A PARTICULAR PURPOSE
+   32 00000000         ;   ARE DISCLAIMED. IN NO EVENT SHALL COPYRIGHT HOLDERS 
+                       AND CONTRIBUTORS BE
+   33 00000000         ;   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL
+                       , EXEMPLARY, OR
+   34 00000000         ;   CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO
+                       , PROCUREMENT OF
+   35 00000000         ;   SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR 
+                       PROFITS; OR BUSINESS
+   36 00000000         ;   INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LI
+                       ABILITY, WHETHER IN
+   37 00000000         ;   CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLI
+                       GENCE OR OTHERWISE)
+   38 00000000         ;   ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, 
+
+
+
+ARM Macro Assembler    Page 2 
+
+
+                       EVEN IF ADVISED OF THE
+   39 00000000         ;   POSSIBILITY OF SUCH DAMAGE.
+   40 00000000         ;   ----------------------------------------------------
+                       -----------------------*/
+   41 00000000         ;/*
+   42 00000000         ;//-------- <<< Use Configuration Wizard in Context Menu
+                        >>> ------------------
+   43 00000000         ;*/
+   44 00000000         
+   45 00000000         
+   46 00000000         ; <h> Stack Configuration
+   47 00000000         ;   <o> Stack Size (in Bytes) <0x0-0xFFFFFFFF:8>
+   48 00000000         ; </h>
+   49 00000000         
+   50 00000000 00000400 
+                       Stack_Size
+                               EQU              0x00000400
+   51 00000000         
+   52 00000000                 AREA             STACK, NOINIT, READWRITE, ALIGN
+=3
+   53 00000000         Stack_Mem
+                               SPACE            Stack_Size
+   54 00000400         __initial_sp
+   55 00000400         
+   56 00000400         
+   57 00000400         ; <h> Heap Configuration
+   58 00000400         ;   <o>  Heap Size (in Bytes) <0x0-0xFFFFFFFF:8>
+   59 00000400         ; </h>
+   60 00000400         
+   61 00000400 00000100 
+                       Heap_Size
+                               EQU              0x00000100
+   62 00000400         
+   63 00000400                 AREA             HEAP, NOINIT, READWRITE, ALIGN=
+3
+   64 00000000         __heap_base
+   65 00000000         Heap_Mem
+                               SPACE            Heap_Size
+   66 00000100         __heap_limit
+   67 00000100         
+   68 00000100         
+   69 00000100                 PRESERVE8
+   70 00000100                 THUMB
+   71 00000100         
+   72 00000100         
+   73 00000100         ; Vector Table Mapped to Address 0 at Reset
+   74 00000100         
+   75 00000100                 AREA             RESET, DATA, READONLY
+   76 00000000                 EXPORT           __Vectors
+   77 00000000                 EXPORT           __Vectors_End
+   78 00000000                 EXPORT           __Vectors_Size
+   79 00000000         
+   80 00000000 00000000 
+                       __Vectors
+                               DCD              __initial_sp ; Top of Stack
+   81 00000004 00000000        DCD              Reset_Handler ; Reset Handler
+   82 00000008         ;DCD     NMI_Handler               ; NMI Handler
+   83 00000008         ;DCD     HardFault_Handler         ; Hard Fault Handler
+   84 00000008         ;DCD     0                         ; Reserved
+
+
+
+ARM Macro Assembler    Page 3 
+
+
+   85 00000008         ;DCD     0                         ; Reserved
+   86 00000008         ;DCD     0                         ; Reserved
+   87 00000008         ;DCD     0                         ; Reserved
+   88 00000008         ;DCD     0                         ; Reserved
+   89 00000008         ;DCD     0                         ; Reserved
+   90 00000008         ;DCD     0                         ; Reserved
+   91 00000008         ;DCD     SVC_Handler               ; SVCall Handler
+   92 00000008         ;DCD     0                         ; Reserved
+   93 00000008         ;DCD     0                         ; Reserved
+   94 00000008         ;DCD     0                         ; PendSV Handler
+   95 00000008         ;DCD     0                         ; SysTick Handler
+   96 00000008         
+   97 00000008         ; External Interrupts
+   98 00000008         ;DCD     0                         ;  0:  Reserved
+   99 00000008         ;DCD     0                         ;  1:  Reserved
+  100 00000008         ;DCD     0                         ;  2:  M0 Timer
+  101 00000008         ;DCD     0                         ;  3:  M0 WDT
+  102 00000008         ;DCD     0                         ;  4:  BLE
+  103 00000008         ;DCD     0                         ;  5:  Keyscan
+  104 00000008         ;DCD     0                         ;  6:  RTC
+  105 00000008         ;DCD     0                         ;  7:  Reserved
+  106 00000008         ;DCD     0                         ;  8:  Reserved
+  107 00000008         ;DCD     0                         ;  9:  Reserved
+  108 00000008         ;DCD     0                         ; 10:  Reserved
+  109 00000008         ;DCD     0                         ; 11:  UART
+  110 00000008         ;DCD     0                         ; 12:  I2C0
+  111 00000008         ;DCD     0                         ; 13:  I2C1
+  112 00000008         ;DCD     0                         ; 14:  SPI0
+  113 00000008         ;DCD     0                         ; 15:  SPI1
+  114 00000008         ;DCD     0                         ; 16:  GPIO
+  115 00000008         ;DCD     0                         ; 17:  I2S
+  116 00000008         ;DCD     0                         ; 18:  SPIF
+  117 00000008         ;DCD     0                         ; 19:  DMAC_INTR     
+                        - combines both the DMAC_INTTC and DMAC_INTERR interrup
+                       t request signals.
+  118 00000008         ;DCD     0                         ; 20:  DMAC_INTTC    
+                        - signals when a transfer has completed 
+  119 00000008         ;DCD     0                         ; 21:  DMAC_INTERR   
+                        - signals when an error has occurred
+  120 00000008         ;DCD     0                         ; 22:  Reserved
+  121 00000008         ;DCD     0                         ; 23:  Reserved
+  122 00000008         ;DCD     0                         ; 24:  Reserved
+  123 00000008         ;DCD     0                         ; 25:  Reserved
+  124 00000008         ;DCD     0                         ; 26:  Reserved
+  125 00000008         ;DCD     0                         ; 27:  Reserved
+  126 00000008         ;DCD     0                         ; 28:  AES
+  127 00000008         ;DCD     0                         ; 29:  ADC
+  128 00000008         ;DCD     0                         ; 30:  QDEC
+  129 00000008         ;DCD     0                         ; 31:  RNG
+  130 00000008         __Vectors_End
+  131 00000008         
+  132 00000008 00000008 
+                       __Vectors_Size
+                               EQU              __Vectors_End - __Vectors
+  133 00000008         
+  134 00000008                 AREA             |.text|, CODE, READONLY
+  135 00000000         
+  136 00000000         
+  137 00000000         ; Reset Handler
+
+
+
+ARM Macro Assembler    Page 4 
+
+
+  138 00000000         
+  139 00000000         Reset_Handler
+                               PROC
+  140 00000000                 EXPORT           Reset_Handler             [WEAK
+]
+  141 00000000                 IMPORT           SystemInit
+  142 00000000                 IMPORT           __main
+  143 00000000         
+  144 00000000 4801            LDR              R0, =SystemInit
+  145 00000002 4780            BLX              R0
+  146 00000004 4801            LDR              R0, =__main
+  147 00000006 4700            BX               R0
+  148 00000008                 ENDP
+  149 00000008         
+  150 00000008         
+  151 00000008         ; Dummy Exception Handlers (infinite loops which can be 
+                       modified)
+  152 00000008         
+  153 00000008         ;NMI_Handler     PROC
+  154 00000008         ;                EXPORT  NMI_Handler               [WEAK
+                       ]
+  155 00000008         ;                B       .
+  156 00000008         ;                ENDP
+  157 00000008         ;HardFault_Handler PROC
+  158 00000008         ;                EXPORT  HardFault_Handler         [WEAK
+                       ]
+  159 00000008         ;                B       .
+  160 00000008         ;                ENDP
+  161 00000008         ;SVC_Handler     PROC
+  162 00000008         ;                EXPORT  SVC_Handler               [WEAK
+                       ]
+  163 00000008         ;                B       .
+  164 00000008         ;                ENDP
+  165 00000008         ;PendSV_Handler  PROC
+  166 00000008         ;                EXPORT  PendSV_Handler            [WEAK
+                       ]
+  167 00000008         ;                B       .
+  168 00000008         ;                ENDP
+  169 00000008         ;SysTick_Handler PROC
+  170 00000008         ;                EXPORT  SysTick_Handler           [WEAK
+                       ]
+  171 00000008         ;                B       .
+  172 00000008         ;                ENDP
+  173 00000008         
+  174 00000008                 ALIGN
+  175 00000008         
+  176 00000008         
+  177 00000008         ; User Initial Stack & Heap
+  178 00000008         
+  179 00000008                 IF               :DEF:__MICROLIB
+  180 00000008         
+  181 00000008                 EXPORT           __initial_sp
+  182 00000008                 EXPORT           __heap_base
+  183 00000008                 EXPORT           __heap_limit
+  184 00000008         
+  185 00000008                 ELSE
+  200                          ENDIF
+  201 00000008         
+  202 00000008         
+
+
+
+ARM Macro Assembler    Page 5 
+
+
+  203 00000008                 END
+              00000000 
+              00000000 
+Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M0 --apcs=interw
+ork --depend=.\objects\startup_cst92f30.d -o.\objects\startup_cst92f30.o -ID:\K
+eil_v5\ARM\RV31\INC -ID:\Keil_v5\ARM\CMSIS\Include -ID:\Keil_v5\ARM\Inc\Chipsea
+\CST92F30 --predefine="__EVAL SETA 1" --predefine="__MICROLIB SETA 1" --predefi
+ne="__UVISION_VERSION SETA 514" --list=.\listings\startup_cst92f30.lst ..\..\..
+\..\components\cmsis\device\keil\startup_cst92f30.s
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+STACK 00000000
+
+Symbol: STACK
+   Definitions
+      At line 52 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      None
+Comment: STACK unused
+Stack_Mem 00000000
+
+Symbol: Stack_Mem
+   Definitions
+      At line 53 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      None
+Comment: Stack_Mem unused
+__initial_sp 00000400
+
+Symbol: __initial_sp
+   Definitions
+      At line 54 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 80 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+      At line 181 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+
+3 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+HEAP 00000000
+
+Symbol: HEAP
+   Definitions
+      At line 63 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      None
+Comment: HEAP unused
+Heap_Mem 00000000
+
+Symbol: Heap_Mem
+   Definitions
+      At line 65 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      None
+Comment: Heap_Mem unused
+__heap_base 00000000
+
+Symbol: __heap_base
+   Definitions
+      At line 64 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 182 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+Comment: __heap_base used once
+__heap_limit 00000100
+
+Symbol: __heap_limit
+   Definitions
+      At line 66 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 183 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+Comment: __heap_limit used once
+4 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+RESET 00000000
+
+Symbol: RESET
+   Definitions
+      At line 75 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      None
+Comment: RESET unused
+__Vectors 00000000
+
+Symbol: __Vectors
+   Definitions
+      At line 80 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 76 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+      At line 132 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+
+__Vectors_End 00000008
+
+Symbol: __Vectors_End
+   Definitions
+      At line 130 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      At line 77 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+      At line 132 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+
+3 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+.text 00000000
+
+Symbol: .text
+   Definitions
+      At line 134 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      None
+Comment: .text unused
+Reset_Handler 00000000
+
+Symbol: Reset_Handler
+   Definitions
+      At line 139 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      At line 81 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+      At line 140 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+
+2 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Absolute symbols
+
+Heap_Size 00000100
+
+Symbol: Heap_Size
+   Definitions
+      At line 61 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 65 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+Comment: Heap_Size used once
+Stack_Size 00000400
+
+Symbol: Stack_Size
+   Definitions
+      At line 50 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+   Uses
+      At line 53 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+Comment: Stack_Size used once
+__Vectors_Size 00000008
+
+Symbol: __Vectors_Size
+   Definitions
+      At line 132 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      At line 78 in file ..\..\..\..\components\cmsis\device\keil\startup_cst92
+f30.s
+Comment: __Vectors_Size used once
+3 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+External symbols
+
+SystemInit 00000000
+
+Symbol: SystemInit
+   Definitions
+      At line 141 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      At line 144 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+Comment: SystemInit used once
+__main 00000000
+
+Symbol: __main
+   Definitions
+      At line 142 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+   Uses
+      At line 146 in file ..\..\..\..\components\cmsis\device\keil\startup_cst9
+2f30.s
+Comment: __main used once
+2 symbols
+352 symbols in table
